@@ -96,7 +96,7 @@ P3, muestra de 300 avisos (aciertos sobre el total, en %):
 - P2: el texto solo predice el segmento de precio con F1 macro de 0.828 y junto con los datos estructurados llega a 0.866. Los coeficientes muestran que pesan el distrito, la cochera, la terraza y el área.
 - En la P1 y la P2 los sentence embeddings quedaron por debajo de TF-IDF.
 - P3: el LLM devolvió un JSON válido en todos los avisos y, junto con las reglas, subió los aciertos de dormitorios de 57.0% a 74.0%. En baños el resultado es bajo (49.0%) y parece que el campo de Properati no cuenta igual los baños de servicio o de visita.
-- Trabajo futuro: etiquetar a mano una muestra para evaluar mejor la P3, probar modelos que lean textos más largos o con ajuste fino, y construir el buscador semántico planteado en el Trabajo Parcial.
+- Trabajo futuro: etiquetar a mano una muestra independiente para validar la P3, probar modelos que lean textos más largos o con ajuste fino, y construir el buscador semántico planteado en el Trabajo Parcial.
 
 ## Licencia
 
